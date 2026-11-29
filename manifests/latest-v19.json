@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.116.0",
-  "build": 2264,
-  "tag": "v19-3.116.0",
+  "version": "3.117.0",
+  "build": 2265,
+  "tag": "v19-3.117.0",
   "source": {
-    "flutter_commit": "4397575360588b2aa38cfad40174a186b83fb319",
+    "flutter_commit": "8f7048f5ea9991d6fe4e5b660edf336bdaa40f70",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "3e7d8954528926b69820169fb90c8bc72ed96d39"
+    "backend_commit": "7c8b155e2725435481ad9e514f96ff21510e7e95"
   },
-  "published_at": "2026-11-25T17:23:21Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.116.0",
-  "body": "## [3.116.0] - 2026-11-25\n\n### Features\n\n- add vendor return warehouse configuration and search dialog\n\n### Bug Fixes\n\n- guard deferred ownership and clear-order recovery\n- reconcile displayed refund VAT at currency precision\n- limit recovery owner writes to voucher flows\n- freeze recovery account before confirmation wait\n- expose recovered vouchers and preserve original RFID evidence\n- deliver confirmed credit while posting remains in review\n- release saved orders before ancillary preparation\n- share silent saved-order handoff and retain unfinished work\n- release confirmed orders and verify recovered credit\n- preserve mixed tenders and reserve recovery scans\n- keep focus on scanner input to prevent cancellation during barcode lookup\n- persist support evidence before parking checkout\n- search company-compatible vendors\n- keep deferred effects fair and validate exchange tags\n- verify saved voucher partner when lookup is incomplete\n- require online confirmation for restored payment intents\n- hand desktop failures to support and preserve deferred work\n- verify customer before issuing recovered credit\n- retain historical confirmed credit compatibility\n- publish phone credit only after sync confirmation\n- release saved refunds pending review\n- clear search errors after retry\n- label unset return warehouse\n- restore automatic return warehouse\n- remove extra localization arguments\n- include return warehouse in search\n- lock source customer and verify currency amounts\n- localize return destination settings\n- refresh destination and product search\n- include free loyalty products in receipt savings (AIONE-899)\n\n### Other Changes\n\n- declare raw-tag fixture after its helper\n- cover retained activation repair and fuel handoff\n- preserve localization formatting after dependency merge\n- isolate quick customer tag widget fixture\n- Keep receipt customer recovery desktop-only\n- Before: Always rounded savings to 2 decimal places. Now: Uses the same precision as checkout—for example, 0 decimals for JPY, 3 for KWD, and 2 for ILS. Applies that precision to both tax calculations and the final savings amount.\n- Fill missing refund customer from the original Odoo receipt\n- Complete refund vouchers before acknowledging recovered orders\n- Updated the savings block to match the example’s layout: - Centered label and amount on separate lines. - Larger, medium-weight font. - Extra spacing below the product count.Reverted the phone-printer savings changes and related tests. The shared calculation, setting, and standard receipt changes remain.\n- Implemented Print Savings on Purchase, default disabled.",
+  "published_at": "2026-11-29T07:48:52Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.117.0",
+  "body": "## [3.117.0] - 2026-11-29\n\n### Features\n\n- improve Preview layout\n- add Week 2 Preview policy status\n- implement set promotion allocation logic\n- add print functionality for inventory documents\n\n### Bug Fixes\n\n- update refund unit allocation logic and enhance test coverage for independent sets\n- format fractional print quantities like receipts\n- match transaction receipt paper widths\n- prevent duplicate vendor-return print jobs\n- protect remote input and preserve edit ranges\n- remove refund diagnostics and correct source lookup test\n- refresh receipts after leaving during save\n- refresh receipts after keyboard save\n- accept zero-value set schedules\n- retain schedules with unrelated rewards\n- preserve set unit schedules with transaction discounts\n- reconcile set discount rounding\n- refund unbundled units first\n- address receipt layout review feedback\n- keep existing localization during review reload\n- paste directly into the focused Nexo field\n- add native text entry for remote support\n- restore native text input for remote typing\n\n### Other Changes\n\n- Fix quick-button defaults for non-English UI\n- Fix mixed-language quick button labels\n- add AION-850 print layout previews\n- Address promotion and button review feedback\n- Fix customer birthdays and POS button displays\n- Hide the Android remote input receiver behind the keyboard\n- Test kiosk authorization through the compact keypad\n- move Preview status to Diagnostics\n- document recurring policy checks\n- run policy and storage regressions\n- link paired Week 2 review\n- Refactor loyalty rule eligibility checks and enhance rewards function to support optional required points\n- Enhance pricing logic and tests for loyalty promotions\n- enhance receipt carton lines table layout and calculations\n- improve receipt detail panel layout and remove unused variables\n- Verify that the compact Settings keypad accepts hardware digits\n- Route physical keypad digits to the active Android numpad\n- Verify that the Settings keypad keeps masking remote text\n- Avoid TeamViewer text retries in regular Android fields\n- Reuse the Android remote keyboard text buffer\n- Test that Settings closes the already open full keyboard\n- Keep Settings credential input in the dialog numpad\n- Route Android typing through the shared Nexo keyboard\n- Reuse the native Android editor when switching fields\n- Keep Android input focused and add a keyboard Paste key\n- Add opt-in inline Android text entry for remote typing",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.116.0-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.116.0/flutter-pos-odoo19-3.116.0-windows-x64.zip",
-      "sha256": "ee4a639b38c6ea8cb28956485bef58901eb9eb4f8c3e208ae6b33ba8536bcd88",
-      "size_bytes": 35532209
+      "name": "flutter-pos-odoo19-3.117.0-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.0/flutter-pos-odoo19-3.117.0-windows-x64.zip",
+      "sha256": "0726bff93b6ae32ae62e35bf54bda5b3c85ba29ccbba2daad3ec48121be49fca",
+      "size_bytes": 35647210
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.116.0-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.116.0/flutter-pos-odoo19-3.116.0-linux-x64.tar.gz",
-      "sha256": "d16cb46f4b2af67ede16d01ccec9d69993e6637cc7497a3e7666f3abc209cabc",
-      "size_bytes": 31548853
+      "name": "flutter-pos-odoo19-3.117.0-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.0/flutter-pos-odoo19-3.117.0-linux-x64.tar.gz",
+      "sha256": "1f38a22f6ea80414ce2bb47f6f09347c5769edfb75c2edcbedc68af4179501e0",
+      "size_bytes": 31657663
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.116.0-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.116.0/flutter-pos-odoo19-3.116.0-android.apk",
-      "sha256": "8ddbbdd04d439caba4db8e1669e04e1da0a5d7be319cc5d89d7a8540772955a0",
-      "size_bytes": 159075822
+      "name": "flutter-pos-odoo19-3.117.0-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.0/flutter-pos-odoo19-3.117.0-android.apk",
+      "sha256": "53d435ca4aa3084775587b493e4b67e2f5d325919893d32974107c1b9088f348",
+      "size_bytes": 159911330
     }
   }
 }
