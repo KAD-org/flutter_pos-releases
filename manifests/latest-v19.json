@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.117.0",
-  "build": 2265,
-  "tag": "v19-3.117.0",
+  "version": "3.117.1",
+  "build": 2266,
+  "tag": "v19-3.117.1",
   "source": {
-    "flutter_commit": "8f7048f5ea9991d6fe4e5b660edf336bdaa40f70",
+    "flutter_commit": "27f07f2a7905771e998707be8e9f72cf44f5f99c",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "7c8b155e2725435481ad9e514f96ff21510e7e95"
+    "backend_commit": "cb11fecf672cf02cc76bef3f1ce1be6283bbc061"
   },
-  "published_at": "2026-11-29T07:48:52Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.117.0",
-  "body": "## [3.117.0] - 2026-11-29\n\n### Features\n\n- improve Preview layout\n- add Week 2 Preview policy status\n- implement set promotion allocation logic\n- add print functionality for inventory documents\n\n### Bug Fixes\n\n- update refund unit allocation logic and enhance test coverage for independent sets\n- format fractional print quantities like receipts\n- match transaction receipt paper widths\n- prevent duplicate vendor-return print jobs\n- protect remote input and preserve edit ranges\n- remove refund diagnostics and correct source lookup test\n- refresh receipts after leaving during save\n- refresh receipts after keyboard save\n- accept zero-value set schedules\n- retain schedules with unrelated rewards\n- preserve set unit schedules with transaction discounts\n- reconcile set discount rounding\n- refund unbundled units first\n- address receipt layout review feedback\n- keep existing localization during review reload\n- paste directly into the focused Nexo field\n- add native text entry for remote support\n- restore native text input for remote typing\n\n### Other Changes\n\n- Fix quick-button defaults for non-English UI\n- Fix mixed-language quick button labels\n- add AION-850 print layout previews\n- Address promotion and button review feedback\n- Fix customer birthdays and POS button displays\n- Hide the Android remote input receiver behind the keyboard\n- Test kiosk authorization through the compact keypad\n- move Preview status to Diagnostics\n- document recurring policy checks\n- run policy and storage regressions\n- link paired Week 2 review\n- Refactor loyalty rule eligibility checks and enhance rewards function to support optional required points\n- Enhance pricing logic and tests for loyalty promotions\n- enhance receipt carton lines table layout and calculations\n- improve receipt detail panel layout and remove unused variables\n- Verify that the compact Settings keypad accepts hardware digits\n- Route physical keypad digits to the active Android numpad\n- Verify that the Settings keypad keeps masking remote text\n- Avoid TeamViewer text retries in regular Android fields\n- Reuse the Android remote keyboard text buffer\n- Test that Settings closes the already open full keyboard\n- Keep Settings credential input in the dialog numpad\n- Route Android typing through the shared Nexo keyboard\n- Reuse the native Android editor when switching fields\n- Keep Android input focused and add a keyboard Paste key\n- Add opt-in inline Android text entry for remote typing",
+  "published_at": "2026-11-30T11:23:18Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.117.1",
+  "body": "## [3.117.1] - 2026-11-30\n\n### Bug Fixes\n\n- preserve entered gift card activation amount\n- log manual refresh decisions\n- confirm manual customer refresh\n- align AION-737 client read contracts\n\n### Other Changes\n\n- Reopening an order now uses its latest search data. Search, sorting, and pagination reset results to the top. Returning from a summary preserves the scroll position.\n- confirm refresh before checking stale names\n- POS name now appears next to Store. POS name and Customer have clickable dropdown arrows. Order Number displays מספר הזמנה in the field, filter chip, and table header.\n- Implemented in Flutter and the API: - Removed POS Number filter and request logic. - Moved Phone next to Customer. - Payment methods now follow the selected POS, resetting unavailable selections to All. - Grid now has the requested eight columns, date + time, and POS Order Number. - Order search uses the POS number instead of invoice numbers.\n- The table was sizing to its content instead of the available space. Fixed—it now fills the results panel’s width, with horizontal scrolling only when needed on smaller screens.\n- The next page loads in the background. Up to 20 pages are cached for fast navigation. Duplicate requests are avoided. Search, Clear, and sorting reset the cache. Search fields and buttons stay fixed while results scroll underneath.\n- Implemented the online search update with combined filters, customer/product autocomplete, validation, Hebrew RTL layout, filter chips, reset, sorting, and 50-row server pagination.",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.117.0-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.0/flutter-pos-odoo19-3.117.0-windows-x64.zip",
-      "sha256": "0726bff93b6ae32ae62e35bf54bda5b3c85ba29ccbba2daad3ec48121be49fca",
-      "size_bytes": 35647210
+      "name": "flutter-pos-odoo19-3.117.1-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.1/flutter-pos-odoo19-3.117.1-windows-x64.zip",
+      "sha256": "1a8c2055796958d89372d7ad8a952054b160acf6ccbc69cad015f0bc06b224c3",
+      "size_bytes": 35674713
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.117.0-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.0/flutter-pos-odoo19-3.117.0-linux-x64.tar.gz",
-      "sha256": "1f38a22f6ea80414ce2bb47f6f09347c5769edfb75c2edcbedc68af4179501e0",
-      "size_bytes": 31657663
+      "name": "flutter-pos-odoo19-3.117.1-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.1/flutter-pos-odoo19-3.117.1-linux-x64.tar.gz",
+      "sha256": "bf07900b9b9ddd1176ab9b68480db06b9afde4ada2db92766b181164d6a3dc35",
+      "size_bytes": 31680014
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.117.0-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.0/flutter-pos-odoo19-3.117.0-android.apk",
-      "sha256": "53d435ca4aa3084775587b493e4b67e2f5d325919893d32974107c1b9088f348",
-      "size_bytes": 159911330
+      "name": "flutter-pos-odoo19-3.117.1-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.117.1/flutter-pos-odoo19-3.117.1-android.apk",
+      "sha256": "22447e84f57ee31697efe61a49ac9f8db10ff6df0541f1f8dc704cb178d3026c",
+      "size_bytes": 160009362
     }
   }
 }
