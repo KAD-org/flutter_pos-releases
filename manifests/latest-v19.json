@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.119.1",
-  "build": 2268,
-  "tag": "v19-3.119.1",
+  "version": "3.119.2",
+  "build": 2269,
+  "tag": "v19-3.119.2",
   "source": {
-    "flutter_commit": "5b4325df8b05d247203f41a51481f02494a0c33b",
+    "flutter_commit": "df3b185d34846e3c1cdbd1b3cd07d4288c8324ed",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "e84faa707883e1f2cb231662cdb0e7113c18e859"
+    "backend_commit": "5bcf4a5703bc4d75b375362000ea6d4ac15faff3"
   },
-  "published_at": "2026-12-06T09:29:59Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.1",
-  "body": "## [3.119.1] - 2026-12-06\n\n### Other Changes\n\n- Updated both connectTimeout and receiveTimeout to 200 seconds\n- Fixed both wide and narrow basket layouts to use checkout’s rounding policy. - All-method rounding: basket shows 50.60. - Cash-only rounding or rounding off: basket shows 50.56.\n- Fixed PayTag Self Order by removing the redundant metadata write after the sale commits. Loyalty metadata remains saved within createQueuedOrder.\n- Fixed: with a 0.10 cash increment, the amount field now defaults to 0.10 instead of 0.11. For mixed payments, accepting 0.10 keeps the remaining 0.01 payable.\n- fix rounding in paytag self order\n- The edit affects successful payments whose terminal response has no reference. - Before: PayTag saved a null reference, which could make checkout reject an already-approved payment. - Now: PayTag uses the original request’s VUID as the reference, matching regular POS.\n- connectTimeout: const Duration(seconds: 100), receiveTimeout: const Duration(seconds: 100),\n- paytag test file\n- Fixed PayTag self-order’s Nayax payment popup cleanup. - Track each payment attempt’s dialogs and close the correct progress and cancellation dialogs. - Prevent overlapping payment attempts while payment or cancellation is pending. - Close the terminal popup before saving the result, with cleanup on errors. - Add 15-second wait limits to payment-status database updates. - Preserve normal successful-payment handling and existing order-clearing safeguards.\n- Updated PayTag rounding on rounding_with_paytag to match regular POS’s remaining-payment calculation: - Cash rounds only the unpaid remainder. - Card uses the exact remaining amount. - Existing captured payments stay unchanged.\n- - Finalization preserves captured amounts without adding artificial payments.\n- Fixed self-service Paytag to use the same rounding rules as regular POS. - Card payments now display and charge ₪412.30 for the reported case. - Cash payments retain configured cash rounding. - Finalization preserves captured amounts without adding artificial payments.",
+  "published_at": "2026-12-06T11:42:30Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.2",
+  "body": "## [3.119.2] - 2026-12-06\n\n### Bug Fixes\n\n- open Nexo keyboard for return customer changes\n\n### Other Changes\n\n- Clicking No no longer remembers the choice. Clicking the same eligible payment method shows the popup again. Enlarged the popup, text, icon, and Yes/No buttons. Already-applied fees still prevent duplicate prompts.\n- Implemented in Odoo and Flutter. - Participates in Return Fee defaults to Yes on payment methods. - Auto Prompt Return Fee on Refund defaults to Disabled. - Eligible refund selections show “Apply Return Fee?” - Yes reuses the existing percentage/cap calculation and updates the refund amount. - No continues without adding a fee. - Existing manual button remains available; duplicate fees are prevented.",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.119.1-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.1/flutter-pos-odoo19-3.119.1-windows-x64.zip",
-      "sha256": "e556e64bd7cda6f07e0d51d6f84b9911f25616fdc53841f3ec873bbc287c44f4",
-      "size_bytes": 35945473
+      "name": "flutter-pos-odoo19-3.119.2-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.2/flutter-pos-odoo19-3.119.2-windows-x64.zip",
+      "sha256": "d5be70594a76908536becab03deec90d6899422b2d682262c95b62e1aba729ad",
+      "size_bytes": 35951648
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.119.1-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.1/flutter-pos-odoo19-3.119.1-linux-x64.tar.gz",
-      "sha256": "ea30542705b152e5b123c27c0fa8b6187b7d1f32732e3061e1d9220e7cafa233",
-      "size_bytes": 31932207
+      "name": "flutter-pos-odoo19-3.119.2-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.2/flutter-pos-odoo19-3.119.2-linux-x64.tar.gz",
+      "sha256": "34777afd8cd10e7f125abbe91370d6548616f35b6cb0f2fb0b9c74095b2bb5da",
+      "size_bytes": 31937334
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.119.1-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.1/flutter-pos-odoo19-3.119.1-android.apk",
-      "sha256": "118a4a22a30c944f04c5c6634be954dd4362c2309e1ee5f3257fed653612fc07",
-      "size_bytes": 161795350
+      "name": "flutter-pos-odoo19-3.119.2-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.2/flutter-pos-odoo19-3.119.2-android.apk",
+      "sha256": "1b6ef125393592096a5e7ff0547d7fdabab4bbbaaa3424ce655dbddc2b513b5d",
+      "size_bytes": 161860342
     }
   }
 }
