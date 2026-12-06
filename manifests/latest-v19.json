@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.119.2",
-  "build": 2269,
-  "tag": "v19-3.119.2",
+  "version": "3.119.3",
+  "build": 2270,
+  "tag": "v19-3.119.3",
   "source": {
-    "flutter_commit": "df3b185d34846e3c1cdbd1b3cd07d4288c8324ed",
+    "flutter_commit": "491339e17aa2970d5b46668760ca3f871f02b73d",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "5bcf4a5703bc4d75b375362000ea6d4ac15faff3"
+    "backend_commit": "8aa2eae47d723c207110cf217df3768b5c80f990"
   },
-  "published_at": "2026-12-06T11:42:30Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.2",
-  "body": "## [3.119.2] - 2026-12-06\n\n### Bug Fixes\n\n- open Nexo keyboard for return customer changes\n\n### Other Changes\n\n- Clicking No no longer remembers the choice. Clicking the same eligible payment method shows the popup again. Enlarged the popup, text, icon, and Yes/No buttons. Already-applied fees still prevent duplicate prompts.\n- Implemented in Odoo and Flutter. - Participates in Return Fee defaults to Yes on payment methods. - Auto Prompt Return Fee on Refund defaults to Disabled. - Eligible refund selections show “Apply Return Fee?” - Yes reuses the existing percentage/cap calculation and updates the refund amount. - No continues without adding a fee. - Existing manual button remains available; duplicate fees are prevented.",
+  "published_at": "2026-12-06T13:00:44Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.3",
+  "body": "## [3.119.3] - 2026-12-06\n\n### Bug Fixes\n\n- verify voucher reprints and retain history pagination\n- print refund vouchers after deferred confirmation\n- preserve the handoff for already unavailable vouchers\n- restore refund voucher checkout printing and history\n\n### Other Changes\n\n- Save new POS customers during full customer sync",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.119.2-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.2/flutter-pos-odoo19-3.119.2-windows-x64.zip",
-      "sha256": "d5be70594a76908536becab03deec90d6899422b2d682262c95b62e1aba729ad",
-      "size_bytes": 35951648
+      "name": "flutter-pos-odoo19-3.119.3-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.3/flutter-pos-odoo19-3.119.3-windows-x64.zip",
+      "sha256": "fecd54014e51c9c85fed307ad26fb79fa182b13daec93a4f965574ca5148b3bd",
+      "size_bytes": 35955479
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.119.2-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.2/flutter-pos-odoo19-3.119.2-linux-x64.tar.gz",
-      "sha256": "34777afd8cd10e7f125abbe91370d6548616f35b6cb0f2fb0b9c74095b2bb5da",
-      "size_bytes": 31937334
+      "name": "flutter-pos-odoo19-3.119.3-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.3/flutter-pos-odoo19-3.119.3-linux-x64.tar.gz",
+      "sha256": "0374876cc50f92d86b54acc667f5de924b4391e1553197f833a0d43bf8c9a85a",
+      "size_bytes": 31947556
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.119.2-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.2/flutter-pos-odoo19-3.119.2-android.apk",
-      "sha256": "1b6ef125393592096a5e7ff0547d7fdabab4bbbaaa3424ce655dbddc2b513b5d",
-      "size_bytes": 161860342
+      "name": "flutter-pos-odoo19-3.119.3-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.3/flutter-pos-odoo19-3.119.3-android.apk",
+      "sha256": "6effc3dfa4a51098805506ede8b6413d2f19dba954895d4e529dadfc5d8fa766",
+      "size_bytes": 161892886
     }
   }
 }
