@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.119.3",
-  "build": 2270,
-  "tag": "v19-3.119.3",
+  "version": "3.119.4",
+  "build": 2271,
+  "tag": "v19-3.119.4",
   "source": {
-    "flutter_commit": "491339e17aa2970d5b46668760ca3f871f02b73d",
+    "flutter_commit": "64ab38b989a7df9522868c22f786702a82c39c18",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "8aa2eae47d723c207110cf217df3768b5c80f990"
+    "backend_commit": "f3749ec1c50229d206b3bd3cab6b44f344c2645a"
   },
-  "published_at": "2026-12-06T13:00:44Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.3",
-  "body": "## [3.119.3] - 2026-12-06\n\n### Bug Fixes\n\n- verify voucher reprints and retain history pagination\n- print refund vouchers after deferred confirmation\n- preserve the handoff for already unavailable vouchers\n- restore refund voucher checkout printing and history\n\n### Other Changes\n\n- Save new POS customers during full customer sync",
+  "published_at": "2026-12-06T19:15:17Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.4",
+  "body": "## [3.119.4] - 2026-12-06\n\n### Bug Fixes\n\n- keep a reopened grid non-interactive until its facts are current\n- refresh a reopened grid when facts arrive; keep display frames flowing in bursts\n- drop the unconditional keep-alive on grid browse facts\n- print tax credit invoice for invoiced linked returns\n- ignore scene changes from the capture frame itself\n- keep warm catalog providers without a pending timer\n\n### Other Changes\n\n- filter a catalog-wide rule's products once per rule set\n- Remove overlapping catalog text worker from the refresh fix\n- background warm refreshes, keep grid facts across updates, sort small searches directly\n- build receipt rasters off the UI thread, skip equal sales totals\n- keep catalog search warm and coalesce Windows display frames\n- Keep cashier actions responsive during POS refresh",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.119.3-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.3/flutter-pos-odoo19-3.119.3-windows-x64.zip",
-      "sha256": "fecd54014e51c9c85fed307ad26fb79fa182b13daec93a4f965574ca5148b3bd",
-      "size_bytes": 35955479
+      "name": "flutter-pos-odoo19-3.119.4-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.4/flutter-pos-odoo19-3.119.4-windows-x64.zip",
+      "sha256": "5a0f44e880d49b7c9c789a99b7af26d549d75d4c6e705ae81481a306e6e80036",
+      "size_bytes": 35967241
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.119.3-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.3/flutter-pos-odoo19-3.119.3-linux-x64.tar.gz",
-      "sha256": "0374876cc50f92d86b54acc667f5de924b4391e1553197f833a0d43bf8c9a85a",
-      "size_bytes": 31947556
+      "name": "flutter-pos-odoo19-3.119.4-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.4/flutter-pos-odoo19-3.119.4-linux-x64.tar.gz",
+      "sha256": "cfa0c6e1d3a1ef8ca4b1ce679c99d4a6bf7a44217e6a20371f700284a931c2a0",
+      "size_bytes": 31956648
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.119.3-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.3/flutter-pos-odoo19-3.119.3-android.apk",
-      "sha256": "6effc3dfa4a51098805506ede8b6413d2f19dba954895d4e529dadfc5d8fa766",
-      "size_bytes": 161892886
+      "name": "flutter-pos-odoo19-3.119.4-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.4/flutter-pos-odoo19-3.119.4-android.apk",
+      "sha256": "0843ce96b6be25b9ef5b8871aa28a253f74543e3b9f69c34c1ec3f88e84f7b6b",
+      "size_bytes": 161975062
     }
   }
 }
