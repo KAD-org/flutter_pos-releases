@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.119.4",
-  "build": 2271,
-  "tag": "v19-3.119.4",
+  "version": "3.119.5",
+  "build": 2272,
+  "tag": "v19-3.119.5",
   "source": {
-    "flutter_commit": "64ab38b989a7df9522868c22f786702a82c39c18",
+    "flutter_commit": "828a434d77bc244c832b782785af8b15057792c9",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "f3749ec1c50229d206b3bd3cab6b44f344c2645a"
+    "backend_commit": "e3c47f8e8c5f8a9fd72c49c07a4d46b216ce2f45"
   },
-  "published_at": "2026-12-06T19:15:17Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.4",
-  "body": "## [3.119.4] - 2026-12-06\n\n### Bug Fixes\n\n- keep a reopened grid non-interactive until its facts are current\n- refresh a reopened grid when facts arrive; keep display frames flowing in bursts\n- drop the unconditional keep-alive on grid browse facts\n- print tax credit invoice for invoiced linked returns\n- ignore scene changes from the capture frame itself\n- keep warm catalog providers without a pending timer\n\n### Other Changes\n\n- filter a catalog-wide rule's products once per rule set\n- Remove overlapping catalog text worker from the refresh fix\n- background warm refreshes, keep grid facts across updates, sort small searches directly\n- build receipt rasters off the UI thread, skip equal sales totals\n- keep catalog search warm and coalesce Windows display frames\n- Keep cashier actions responsive during POS refresh",
+  "published_at": "2026-12-07T12:16:02Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.5",
+  "body": "## [3.119.5] - 2026-12-07\n\n### Bug Fixes\n\n- keep receipt printing controls responsive\n- show confirmed deferred refund receipts and print off the UI isolate\n- align gift-card validation with Odoo\n- validate configured gift-card tenders before payment\n- print deferred vouchers when the refund settles\n- print a confirmed deferred voucher without waiting for the sync pass\n- print the credit invoice when a deferred voucher return confirms\n- queue Print and Exchange taps made while a receipt is printing\n\n### Other Changes\n\n- preserve the waiver text in YAML\n- report the PR #775 validation waiver\n- waive VPS validation for PR #775\n- share deferred refund coverage with PR 769\n- use the deferred refund trigger from PR 769",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.119.4-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.4/flutter-pos-odoo19-3.119.4-windows-x64.zip",
-      "sha256": "5a0f44e880d49b7c9c789a99b7af26d549d75d4c6e705ae81481a306e6e80036",
-      "size_bytes": 35967241
+      "name": "flutter-pos-odoo19-3.119.5-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.5/flutter-pos-odoo19-3.119.5-windows-x64.zip",
+      "sha256": "56eeabfde902d2f698a4bd2b8af8ddef699e00e1cb1166c5d8e88d6101879164",
+      "size_bytes": 35976213
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.119.4-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.4/flutter-pos-odoo19-3.119.4-linux-x64.tar.gz",
-      "sha256": "cfa0c6e1d3a1ef8ca4b1ce679c99d4a6bf7a44217e6a20371f700284a931c2a0",
-      "size_bytes": 31956648
+      "name": "flutter-pos-odoo19-3.119.5-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.5/flutter-pos-odoo19-3.119.5-linux-x64.tar.gz",
+      "sha256": "60fb83f20c2fe5c7cedd4fc0841e6b7204315765ab5d2fcf0f3915d3a4abb3c3",
+      "size_bytes": 31968010
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.119.4-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.4/flutter-pos-odoo19-3.119.4-android.apk",
-      "sha256": "0843ce96b6be25b9ef5b8871aa28a253f74543e3b9f69c34c1ec3f88e84f7b6b",
-      "size_bytes": 161975062
+      "name": "flutter-pos-odoo19-3.119.5-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.5/flutter-pos-odoo19-3.119.5-android.apk",
+      "sha256": "46da1c6c53ec5da074140dbe019ea5cd36f4716ae43b11fd36c8021b9da58993",
+      "size_bytes": 161974978
     }
   }
 }
