@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.119.5",
-  "build": 2272,
-  "tag": "v19-3.119.5",
+  "version": "3.119.6",
+  "build": 2273,
+  "tag": "v19-3.119.6",
   "source": {
-    "flutter_commit": "828a434d77bc244c832b782785af8b15057792c9",
+    "flutter_commit": "c32afb5b88a8dda587b2930108984ac3917be1a6",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "e3c47f8e8c5f8a9fd72c49c07a4d46b216ce2f45"
+    "backend_commit": "1a6a8d4cd7c0ca46e4e9962637ba20faa63ce391"
   },
-  "published_at": "2026-12-07T12:16:02Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.5",
-  "body": "## [3.119.5] - 2026-12-07\n\n### Bug Fixes\n\n- keep receipt printing controls responsive\n- show confirmed deferred refund receipts and print off the UI isolate\n- align gift-card validation with Odoo\n- validate configured gift-card tenders before payment\n- print deferred vouchers when the refund settles\n- print a confirmed deferred voucher without waiting for the sync pass\n- print the credit invoice when a deferred voucher return confirms\n- queue Print and Exchange taps made while a receipt is printing\n\n### Other Changes\n\n- preserve the waiver text in YAML\n- report the PR #775 validation waiver\n- waive VPS validation for PR #775\n- share deferred refund coverage with PR 769\n- use the deferred refund trigger from PR 769",
+  "published_at": "2026-12-07T13:39:18Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.6",
+  "body": "## [3.119.6] - 2026-12-07\n\n### Bug Fixes\n\n- reconcile gift card activation status before discard\n- preserve receipt recovery transaction syntax\n- keep deleted wallet tenders out of checkout recovery\n- clear pending wallet redemptions on payment discard\n- restore split checkout after restart and persist discard\n\n### Other Changes\n\n- waive VPS validation for PR #768\n- Resume standalone gift card activation after POS restart\n- stub desktop checkout restore in register harness",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.119.5-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.5/flutter-pos-odoo19-3.119.5-windows-x64.zip",
-      "sha256": "56eeabfde902d2f698a4bd2b8af8ddef699e00e1cb1166c5d8e88d6101879164",
-      "size_bytes": 35976213
+      "name": "flutter-pos-odoo19-3.119.6-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.6/flutter-pos-odoo19-3.119.6-windows-x64.zip",
+      "sha256": "02d48cbe8450668a07e4f802bba9c86329254d7096c4bf5abff4eb297e8c6b39",
+      "size_bytes": 35984719
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.119.5-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.5/flutter-pos-odoo19-3.119.5-linux-x64.tar.gz",
-      "sha256": "60fb83f20c2fe5c7cedd4fc0841e6b7204315765ab5d2fcf0f3915d3a4abb3c3",
-      "size_bytes": 31968010
+      "name": "flutter-pos-odoo19-3.119.6-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.6/flutter-pos-odoo19-3.119.6-linux-x64.tar.gz",
+      "sha256": "8ae9bee9a43437977a039232dacb7ee4802283878c7d12e52c8fc2cf2535dee6",
+      "size_bytes": 31965495
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.119.5-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.5/flutter-pos-odoo19-3.119.5-android.apk",
-      "sha256": "46da1c6c53ec5da074140dbe019ea5cd36f4716ae43b11fd36c8021b9da58993",
-      "size_bytes": 161974978
+      "name": "flutter-pos-odoo19-3.119.6-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.6/flutter-pos-odoo19-3.119.6-android.apk",
+      "sha256": "c493a115bcaa55f349e9babd1a40b6a8f3819d7d7e937d6ce45aa4a8b394d568",
+      "size_bytes": 162007646
     }
   }
 }
