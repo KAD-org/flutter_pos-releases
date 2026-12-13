@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.119.6",
-  "build": 2273,
-  "tag": "v19-3.119.6",
+  "version": "3.120.0",
+  "build": 2274,
+  "tag": "v19-3.120.0",
   "source": {
-    "flutter_commit": "c32afb5b88a8dda587b2930108984ac3917be1a6",
+    "flutter_commit": "2febb10e37c7f7d7a313e3e7d21a180f6a74adf3",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "1a6a8d4cd7c0ca46e4e9962637ba20faa63ce391"
+    "backend_commit": "91810ac824c785a9ac00b07f4584388951ff1174"
   },
-  "published_at": "2026-12-07T13:39:18Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.119.6",
-  "body": "## [3.119.6] - 2026-12-07\n\n### Bug Fixes\n\n- reconcile gift card activation status before discard\n- preserve receipt recovery transaction syntax\n- keep deleted wallet tenders out of checkout recovery\n- clear pending wallet redemptions on payment discard\n- restore split checkout after restart and persist discard\n\n### Other Changes\n\n- waive VPS validation for PR #768\n- Resume standalone gift card activation after POS restart\n- stub desktop checkout restore in register harness",
+  "published_at": "2026-12-13T15:24:35Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.120.0",
+  "body": "## [3.120.0] - 2026-12-13\n\n### Features\n\n- configure required customer name fields (AION-891)\n- report slow checkout incidents to the fleet dashboard\n- require one-time manager card approval in POS\n- complete configurable gift promotion workflows\n- add scan promotion gift items and gift items sorting options\n\n### Bug Fixes\n\n- preserve legacy scanned gift discounts\n- reserve qualifying units for repeated gift sets\n- preserve legacy Multipass prepay capture evidence (AION-1103)\n- reject mixed renewal baskets before payment\n- pin the reviewed cross-branch stock API\n- account for tax on popup gift rewards\n- preview benefits with same-checkout renewal\n- load confirmed activity before local history refunds\n- hide refund deduction for confirmed zero-award sales\n- remove cancelled Multipass payments from checkout (AION-1103)\n- pin protected backend earning decisions\n- respect active membership earning policy\n- apply promotions to exchange purchases\n- type-check incident reporter enrollment\n- retain safe swipe and checkout audit references\n- localize card prompts and center swipe errors\n- count gift sets for each required condition\n- remove obsolete device gift sorting setting\n\n### Other Changes\n\n- Implemented in both close-register flows. - Cashier can continue after acknowledging an unresolved-payment warning, or cancel. - Unverified local payments are excluded from fallback totals. - The closing note records that reconciliation is required. - Automatic closing still defers without cashier acknowledgement. - Z may remain unavailable until verification succeeds.\n- use real gift promotion in POS layout fixture\n- isolate layout settings in promotion fixtures\n- Fixed the shared test fixture to supply the correct report provider for desktop and phone layouts.\n- isolate authentication in checkout regression fixtures\n- Fixed. The test fixture lacked the identity, payment evidence, and API responses required by the new verification step. Updated the fixture and loaded the shared test fonts. All four lifecycle tests now pass, including the exact recovery-journal preservation check. Production closing logic was unchanged.\n- The desktop screen stopped loading reportZDataProvider, but preview and print still checked its cached valueOrNull. That returned null even though the session had report data.\n- fixed point 2/4/5\n- make connectivity debounce checks deterministic\n- isolate clear-order widget fixtures and drain Drift teardown\n- pin same-checkout renewal backend\n- AION-1098 Show available stock across branches in POS\n- pin localized membership configuration companion\n- Fixed: missing tax alone no longer blocks closing or removes verified payments. - Cash, payment methods, order counts, and gross sales remain included. - X/Z and desktop reports show VAT and net excluding VAT as unavailable when tax evidence is missing, with an explanatory notice. - Confirmed zero-tax orders behave normally.\n- Reduced the changes in both close-register flows: - No failed orders: preserves the original flow and fallback behavior. - Failed orders present: refreshes and verifies totals before counting, retrying if recovery changes them.\n- Done. X/Z now include failed-order amounts and quantities in their matching category rows, including refunds. Removed “Unposted sales” and the item-count exclusion note.\n- Done. X/Z now include failed-order amounts and quantities in their matching category rows, including refunds. Removed “Unposted sales” and the item-count exclusion note.\n- Final Z fetches fresh totals after session closing. Failed orders are verified before and after fetching totals; changes trigger up to three attempts. Desktop reports and X/Z previews use the same check. Unstable or unverified results stop printing with an error.\n- isolate receipt loyalty cart fixture\n- X and Z now include verified missing failed orders in Amount, Net Total, VAT, and Grand Total, as well as payment totals\n- quarantine deferred refund timeout\n- Desktop X printing and preview now include verified failed-order payments in the existing payment-method totals, like Z—including cash, cards, and foreign currencies.\n- Updated both desktop  report screens to include confirmed missing failed orders in: - Orders count. - Payments grouped by payment method. - Cash from orders and expected cash. - Credit-card totals and breakdown.\n- Implemented. Cash payments from this session’s failed orders confirmed missing from Odoo now increase: - Cash totals on the close-register screen. - Expected cash in the counting/declaration dialog. - Expected cash on the printed declaration report.\n- align weight exchange promotion eligibility\n- Changed: confirmed missing failed orders’ payments now merge into the existing payment-method rows and payment total, using their actual split-payment amounts.\n- After closing, the Z report prints a separate table of this session’s still-failed orders confirmed missing from Odoo, including references, amounts, payment methods, and totals by currency.\n- pin verified native backend fixture\n- use boolean skip for refund timeout quarantine\n- quarantine hanging deferred refund timeout case",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.119.6-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.6/flutter-pos-odoo19-3.119.6-windows-x64.zip",
-      "sha256": "02d48cbe8450668a07e4f802bba9c86329254d7096c4bf5abff4eb297e8c6b39",
-      "size_bytes": 35984719
+      "name": "flutter-pos-odoo19-3.120.0-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.120.0/flutter-pos-odoo19-3.120.0-windows-x64.zip",
+      "sha256": "112cecfe95c920600e7d8044586adc8867552ce74efba6fa22f0f3d4b14a8711",
+      "size_bytes": 36103983
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.119.6-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.6/flutter-pos-odoo19-3.119.6-linux-x64.tar.gz",
-      "sha256": "8ae9bee9a43437977a039232dacb7ee4802283878c7d12e52c8fc2cf2535dee6",
-      "size_bytes": 31965495
+      "name": "flutter-pos-odoo19-3.120.0-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.120.0/flutter-pos-odoo19-3.120.0-linux-x64.tar.gz",
+      "sha256": "87717efae295217c4e2274042c01d066baddaa0b3d57cedf63e6ab1225bd14ba",
+      "size_bytes": 32089272
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.119.6-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.119.6/flutter-pos-odoo19-3.119.6-android.apk",
-      "sha256": "c493a115bcaa55f349e9babd1a40b6a8f3819d7d7e937d6ce45aa4a8b394d568",
-      "size_bytes": 162007646
+      "name": "flutter-pos-odoo19-3.120.0-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.120.0/flutter-pos-odoo19-3.120.0-android.apk",
+      "sha256": "17ac2aae00771e03bb637da3c7480da4ee063e390ab616744dee73b90535607b",
+      "size_bytes": 162992582
     }
   }
 }
