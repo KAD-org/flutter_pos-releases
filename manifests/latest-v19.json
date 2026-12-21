@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.122.0",
-  "build": 2275,
-  "tag": "v19-3.122.0",
+  "version": "3.122.1",
+  "build": 2276,
+  "tag": "v19-3.122.1",
   "source": {
-    "flutter_commit": "447354ece0fe01965e488ddc1f1649f539e36353",
+    "flutter_commit": "61c3c4dc69a72fc5c8558201be276a9b4c45acd7",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "4143c70f8beb6a36f476e230b3d07e94e98cd471"
+    "backend_commit": "612f6acc7f697e96629625b327c66b27968fe651"
   },
-  "published_at": "2026-12-20T09:22:54Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.122.0",
-  "body": "## [3.122.0] - 2026-12-20\n\n### Features\n\n- check Multipass balance during payment\n- add configurable login shortcuts and permission-scoped closed-shift reports\n- offer attendance and permitted operations on closed registers\n- review product and purchase labels when enabled in Odoo\n- guard live diagnostics and resume verified encrypted parts\n- add pagination and fingerprint attendance controls\n\n### Bug Fixes\n\n- preserve pending button edits during settings sync (AION-1139)\n- align clear button defaults and transaction labels (AION-1136)\n- preserve deposit receipt counts after logout (AION-1166)\n- preserve merchant labels when rebinding buttons (AION-1136)\n- protect pending deposit recovery (AION-1166)\n- keep register shortcuts visible when session status is stale\n- keep payment recovery warning readable (AION-1136)\n- preserve saved button display language (AION-1136)\n- retain batch evidence across register close navigation (AION-1097)\n- preserve current settings when restoring presets (AION-1139)\n- update saved transaction button labels (AION-1136)\n- preserve PayTag order RFID values (AION-1043)\n- restore register presets and imported buttons (AION-1139)\n\n### Other Changes\n\n- Preserve a scoped capture refusal across cold snapshot recovery\n- AION-1147 Address customer display review feedback\n- Preserve legacy scope checks and distinguish parked verification from execution\n- Interrupt legacy full capture on checkout activity and defer without consuming retries\n- Defer unpaced SQLite verification to strict idle within the same snapshot grant\n- Keep resumable completion identity through cold ACK recovery and verify delivered POS scope\n- Guard idle Phone checkout and pause interrupted grant uploads before retry\n- Fixed the pending repair state: clearing or replacing the basket now cancels its repair completion, so Customer B’s next sale cannot inherit it. This covers both POS layouts.\n- AION-1097 Quarantine damaged SHVA queues without blocking new batches\n- AION-1166 Add cash deposit receipts and offline posting\n- After a saved sale, pointer/cache-write failures no longer block completion once the in-memory session is cleared. Start New Order and timeout now navigate home without repeating cleanup. Payment stays removed; neutralization retries still reuse the saved order.\n- Start New Order and timeout now explicitly remove Success before navigating home. Payment stays removed, preventing a return to the completed payment screen. Neutralization retries still reuse the saved order ID.\n- AION-1147 Align customer display discounts with the cashier cart\n- Reads locally synced POS configuration—no extra request on confirmation. Defaults to 1,500. Updates after configuration refresh/sync. Backend still enforces the current company maximum.\n- Allow budgeted v2 capture during shopping with protected checkout preemption\n- Yield recovered capacity transfers to normal sync and interrupt SQLite verification on checkout\n- Isolate diagnostic source-reset tests from Windows hardware identity\n- Exercise diagnostic encoder lifecycle and concurrent sale survival in Flutter validation\n- Load SyncEngine order follow-ups and drain the provider refresh in diagnostics tests\n- Bind v2 activity observation to the mounted router and fail closed on disposal\n- Prove v2 cancellation preserves a held sales ACK and durable pending work\n- Latch foreground work during v2 admission, kiosk startup and short dialogs\n- Compare pinned SQLite stepping and verify v2 interruption during an actual copy\n- Preempt capacity exports on checkout events between idle probes\n- Defer v2 exports on unresolved navigation, retained kiosk work or tender evidence\n- Enrol the synthetic local database before accepting paired capacity commands\n- Bind capacity captures to an independently initialized local source and device\n- Report v2 SQLite observations separately from authorization and verify them on resume\n- Move v2 manifest encoding and resume validation off the register UI isolate\n- Account for paced frame duration before capture and lease renewal\n- Bind v2 capture to the active register and recheck retained source ownership\n- Resume verified v2 lease prefixes and exercise lost part receipts\n- Validate live snapshot admission boundaries and fix UUID matcher initialization\n- Exercise capacity grants and strict restore in development diagnostics CI\n- Join Windows restore readers and exercise paired multi-frame diagnostics\n- Bind full diagnostics to explicit capacity grants and paced transfer\n- Simple payments: unchanged; no duplicate check. Two-phase payments: check only if the same Nayax payment method already has a successful payment in the current transaction, including restored payments. After Phase 1, compare the returned card’s last four digits against those saved payments. Match: call abortTransaction, skip Phase 2, and display the duplicate-card message. No match or missing digits: continue the existing payment flow.\n- Support deep Windows diagnostic staging through SQLite, restart and cleanup\n- AION-1097 Verify SHVA retries across account changes and SQLite reopen\n- AION-1097 Keep delayed SHVA reports with the originating Odoo account\n- Reconcile queued snapshot verification without occupying diagnostic dispatch\n- Use concrete synthetic X25519 fixture types in restart and lease tests\n- Run isolated snapshot resume and renewal regressions in development PR validation\n- Bind targeted orders to the requested POS and renew upload leases on forward progress\n- verify diagnostic capture, restore and post-abort sales independently\n- Fixed locally in [paytag_payment_flow.dart](C:/docker/AIONE_PROJECTS/flutter_pos/lib/features/paytag_self_order/presentation/paytag_payment_screen/paytag_payment_flow.dart). - Retry inside neutralization reuses the same saved order reference. - Done after failure or partial success now proceeds to the receipt. - Neutralization exceptions no longer return the customer to payment. - The completed basket is cleared, and the receipt replaces the payment screen.\n- update transaction terminology expectations (AION-1136)\n- AION-1136 Use transaction terminology in NEXO POS\n- Added .widget_preview/ back to [.gitignore (line 30)](/C:/docker/AIONE_PROJECTS/flutter_pos/.gitignore:30). Verified Git now ignores its files.\n- Fixed the guard to allow customer edits while still checking transaction, account, and POS identity.\n- Tap customer name to select an existing customer or create a new one.\n- Fixed both POS layouts to send it. Backend fields now resolve the payment order even if it syncs after handover, and show its invoice when available.",
+  "published_at": "2026-12-21T15:31:06Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.122.1",
+  "body": "## [3.122.1] - 2026-12-21\n\n### Other Changes\n\n- AION-1166 Use the signed-in account for automatic draft order repair\n- AION-1166 Fix account validation for cumulative cash deposits",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.122.0-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.0/flutter-pos-odoo19-3.122.0-windows-x64.zip",
-      "sha256": "a9ab7d61bb48aeb626fba86e1f2770f86d01242d4b2db9a73fc5eaf14220baa4",
-      "size_bytes": 36290670
+      "name": "flutter-pos-odoo19-3.122.1-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.1/flutter-pos-odoo19-3.122.1-windows-x64.zip",
+      "sha256": "efb63b389cba227f20e48c535b1890cff8f907622fedafef3a04c93564ae0abc",
+      "size_bytes": 36288021
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.122.0-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.0/flutter-pos-odoo19-3.122.0-linux-x64.tar.gz",
-      "sha256": "40d3b1b1a4f6409b070ec8b40730fd98b1b60588cfc331f3a84de4ca9c4d3901",
-      "size_bytes": 32259232
+      "name": "flutter-pos-odoo19-3.122.1-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.1/flutter-pos-odoo19-3.122.1-linux-x64.tar.gz",
+      "sha256": "a118e695a6238f52e46ba456b8b28b189fc416a6154baea63f08d664d18d7e67",
+      "size_bytes": 32255583
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.122.0-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.0/flutter-pos-odoo19-3.122.0-android.apk",
-      "sha256": "b44746f263cd51836d9c0eb6d3def8a1bc72cc930eb146064e497d7da3582d0d",
-      "size_bytes": 164123762
+      "name": "flutter-pos-odoo19-3.122.1-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.1/flutter-pos-odoo19-3.122.1-android.apk",
+      "sha256": "2df21371a76110c2edfb33500da2cb391f602a29171756d2ca20086330e5dba4",
+      "size_bytes": 164121034
     }
   }
 }
