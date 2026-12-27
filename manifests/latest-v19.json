@@ -3,36 +3,36 @@
   "stream": "v19",
   "channel": "stable",
   "odoo_major": 19,
-  "version": "3.122.1",
-  "build": 2276,
-  "tag": "v19-3.122.1",
+  "version": "3.123.0",
+  "build": 2279,
+  "tag": "v19-3.123.0",
   "source": {
-    "flutter_commit": "61c3c4dc69a72fc5c8558201be276a9b4c45acd7",
+    "flutter_commit": "bc6eb1bde1f0f8e74aeb0b3ce08b10082b35a708",
     "backend_addon": "flutter_pos_api",
     "backend_branch": "odoo19/main",
-    "backend_commit": "612f6acc7f697e96629625b327c66b27968fe651"
+    "backend_commit": "fde89f92556fd803c47bb1693150ccb846988eb6"
   },
-  "published_at": "2026-12-21T15:31:06Z",
-  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.122.1",
-  "body": "## [3.122.1] - 2026-12-21\n\n### Other Changes\n\n- AION-1166 Use the signed-in account for automatic draft order repair\n- AION-1166 Fix account validation for cumulative cash deposits",
+  "published_at": "2026-12-27T13:13:36Z",
+  "release_url": "https://github.com/KAD-org/flutter_pos-releases/releases/tag/v19-3.123.0",
+  "body": "## [3.123.0] - 2026-12-27\n\n### Features\n\n- drop Shopify payments with a lost reply like a card (AION-1081)\n- enhance membership renewal handling and coupon management\n- log lost characters and unrouted keys with screen context\n- show shift status and explicit clock actions in NEXO (AION-1093)\n- require a fresh return salesperson when configured (AION-1212)\n- scope enrolled manager card requests and approvals\n- enable scoped terminal activation in standard NEXO builds\n- support public branch QR and fresh registration lookup\n- support queued club invitations and QR fallback (AION-661)\n\n### Bug Fixes\n\n- add selected POS config provider to prepay tender fixture\n- price points after the transaction discount and tag cash rounding (AION-1227)\n- classify picker scans by key timestamps, not delivery timing (NEXO-1159)\n- adjust minimum spend calculation to consider product-specific rules\n- keep membership quantities consistent through reservation retries\n- preserve the owning reservation and isolate rule engine tests (AION-1227)\n- reconcile renewal redemptions before payment and restore (AION-1227)\n- handle Android and short scans and stop stale picker alerts (NEXO-1159)\n- use the in-cart renewal grade for membership coupons (AION-1227)\n- exclude synthetic discount lines from renewal redemption (AION-1227)\n- guard point value, edited drafts and shared contacts at checkout (AION-1220)\n- pass on unhandled keys and drop password character counts\n- reset scan panel to barcode entry after every submission (AION-1207)\n- localize definitive rejections and retain uncertain outcomes\n- preserve the first SKU digit on Windows focus (AION-1207)\n- require an exact verified lookup and clear recovered delivery warnings (AION-661)\n- select the line a scan actually created or incremented (AION-1239)\n- isolate pump payment lookups and cache writes by register (AION-1206)\n- keep password length out of the log after its field closes\n- reconcile cleared unpaid orders after a lost reservation reply\n- reconcile lost membership reservations before dispatching payment\n- recover interrupted exchanges and allow safe fresh retargeting (AION-905)\n- guard pay-at-pump checkout against register changes (AION-1206)\n- recover missing configs and retain picker choices across refresh (AION-1212)\n- process PAP across preset switches and preserve hidden stacks (AION-1206)\n- keep saved salesperson choices and retry policy reads (AION-1212)\n- protect shared tax IDs and translations across carts\n- release abandoned history reads before fingerprint scans\n- keep phone checkout and cart gateway unchanged (AION-1239)\n- honor salesperson overrides for current and future lines (AION-1239)\n- stop dropping USB keyboard input while the on-screen keyboard is open\n- preview membership earnings with the posted redemption split\n- allow existing points in join and renewal baskets and persist repricing (AION-1220)\n- use the synced company salesperson policy across registers (AION-1212)\n- request manager reapproval on ambiguous activation (AION-905)\n- preserve terminal work through assisted activation recovery (AION-905)\n- show pump panels only on the Gas Station preset (AION-1206)\n- sync return salesperson selection through NEXO device settings (AION-1212)\n- reserve the configured panel before pump discovery (AION-1206)\n- avoid Android freezes during catalog refresh\n- reconcile confirmed club tags before the next catalog sync\n- apply configured member pricing on qualifying joins (AION-1220)\n- preserve manual SKU entry after cart quantity edits (AION-1207)\n- preserve Space activation in the salesperson picker (NEXO-1159)\n- keep warning on scans until salesperson confirmation (NEXO-1159)\n- warn cashiers about scans blocked by salesperson selection (NEXO-1159)\n- respect issuer expiry even with a slow terminal clock\n- confirm MQTT cashier policy under the admitted auth scope\n- publish enrolled card directories with a durable owner fence\n- keep register lifecycle idle through activation commit\n- align activation entry and login smoke with runtime policy\n- guard destructive local reset on enrolled terminals\n- keep device enrollment and revocation transitions ordered\n- preserve terminal scope during cashier changes and checkout handoff\n- rebuild retained transport after rejected activation\n- use register labels and product barcodes (AION-661)\n- reuse customer refresh for public club registration lookup\n- confirm verified club registration cancellation (AION-661)\n\n### Other Changes\n\n- AION-1081 Preserve Shopify reversal retries and atomically transfer pending evidence\n- AION-1081 Pin backend with the validated POS configuration controller\n- bump flutter_pos_api to c7fa9b50 for renewal ordinary-points fixes\n- AION-1081 Reconcile direct pending Shopify debits and skip unused fuel refund settings\n- compare the upload fixture independent of line endings (AION-1227)\n- Revert \"fix(loyalty): adjust minimum spend calculation to consider product-specific rules\"\n- AION-1081 Enforce Shopify tender references and redact redeemable codes from diagnostic logs\n- AION-1081 Support physical amount entry and grouped codes, hide Odoo gift card actions in Shopify mode\n- AION-1081 Preserve scanned Shopify card endings and unblock phone split checkout\n- match the redemption override and pin the resolved API (AION-1227)\n- pin the tested renewal API revision (AION-1227)\n- AION-1227 Point POS at the updated renewal API and exclude unrelated QA notes\n- AION-1081 Block new Shopify payments when the integration is disabled\n- AION-1081 Reconcile pending Shopify payments on phone and desktop without a second debit\n- Confirm Shopify debits before applying payments and update card search, issuance and migrated history\n- preserve gross exchange reversals across VAT modes (AION-1221)\n- Point Flutter POS at the loyalty renewal API 19.0.3.122.4\n- Implement loyalty renewal functionality in cart and update related tests\n- share four Flutter test slots across snapshot, unit and widget suites\n- Reconcile rejected membership retries before releasing checkout\n- Recover interrupted membership reservations with the original request\n- Wait for local loyalty recovery checks before the first payment tap\n- Prevent refunded membership redemptions from returning on draft resume\n- Bound Flutter PR test workers and isolate scratch files per runner job\n- AION-1220 Reconcile membership reversals before payment and align points minimum spend\n- AION-905: preserve the activation destination through router refresh\n- AION-905: expose server Continue and preserve automatic activation serial discovery\n- AION-1220 Preserve parked membership redemptions while programs load\n- Remove misleading Shopify balance warning for valid partial payments\n- Cover Shopify gift card checkout, outage recovery, history and printing in frontend tests\n- Integrate Shopify gift card activation, redemption, recovery and transaction history in Nexo\n- AION-1221 Preserve discount reversals during exchange sync\n- Reject incomplete Odoo password sessions\n- Verify scoped activation policy before legacy password recovery\n- verify legacy and enrolled order audit wire compatibility\n- Isolate rejected cashier policy events without blocking enrolled delivery\n- Verify and persist enrolled cashier policy without changing legacy authorization\n- Keep the manager approval surface mounted before showing failure\n- Separate manager policy expiry and authority loss\n- Fence denied or superseded manager policy and serialize retained audit\n- Keep enrolled manager directory authorization within the verified session\n- Invalidate enrolled manager policy on typed scope denials\n- cover activation after Settings policy reentry",
   "assets": {
     "windows": {
-      "name": "flutter-pos-odoo19-3.122.1-windows-x64.zip",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.1/flutter-pos-odoo19-3.122.1-windows-x64.zip",
-      "sha256": "efb63b389cba227f20e48c535b1890cff8f907622fedafef3a04c93564ae0abc",
-      "size_bytes": 36288021
+      "name": "flutter-pos-odoo19-3.123.0-windows-x64.zip",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.123.0/flutter-pos-odoo19-3.123.0-windows-x64.zip",
+      "sha256": "eebfe39ff16cd17c5d3c2d32291df9be3525bf106c160b8262d7c2dffe231cff",
+      "size_bytes": 36611662
     },
     "linux": {
-      "name": "flutter-pos-odoo19-3.122.1-linux-x64.tar.gz",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.1/flutter-pos-odoo19-3.122.1-linux-x64.tar.gz",
-      "sha256": "a118e695a6238f52e46ba456b8b28b189fc416a6154baea63f08d664d18d7e67",
-      "size_bytes": 32255583
+      "name": "flutter-pos-odoo19-3.123.0-linux-x64.tar.gz",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.123.0/flutter-pos-odoo19-3.123.0-linux-x64.tar.gz",
+      "sha256": "e78a19a14f7ae54a84b23c0e612aa3b14370a18f7a75e6c9d1b44fcaf114c498",
+      "size_bytes": 32574081
     },
     "android": {
-      "name": "flutter-pos-odoo19-3.122.1-android.apk",
-      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.122.1/flutter-pos-odoo19-3.122.1-android.apk",
-      "sha256": "2df21371a76110c2edfb33500da2cb391f602a29171756d2ca20086330e5dba4",
-      "size_bytes": 164121034
+      "name": "flutter-pos-odoo19-3.123.0-android.apk",
+      "url": "https://github.com/KAD-org/flutter_pos-releases/releases/download/v19-3.123.0/flutter-pos-odoo19-3.123.0-android.apk",
+      "sha256": "7e3d3718485c9474c0031c2a276400880b1923a4b2ee75ad27e9ac14057f0c5a",
+      "size_bytes": 165991750
     }
   }
 }
